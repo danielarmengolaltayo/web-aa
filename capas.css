@@ -56,10 +56,10 @@
 :is(.fi, .lb) .ftx .fmo { white-space:pre; display:table; margin-inline:auto; text-align:left; }   
 :is(.fi, .lb) .ftx ul { margin:0; padding-left:1.1em; }   
 .lpie a, .lpie a:visited, :is(.fi, .lb) .ftx .fpq a { color:inherit; text-decoration:none; border-bottom:1px solid currentColor; }
-.zm { position:fixed; inset:0; right:calc(-1 * var(--SB, 0px)); z-index:11; background:none; overflow:hidden; cursor:zoom-out; touch-action:none; }
+.zm { position:fixed; inset:0; right:calc(-1 * var(--SB, 0px)); z-index:11; background:none; overflow:hidden; cursor:zoom-out; touch-action:pinch-zoom; }   
 .zm[hidden] { display:none; }
 html.zma .lb > *, html.zma .fi > * { visibility:hidden; }
 html.zma .fi { overflow:hidden; }
-.zm .zb { position:absolute; inset:calc(var(--G) + var(--COL)) calc(var(--M) + 2 * var(--G) + var(--COL)); visibility:hidden; pointer-events:none; }   
+.zm .zb { position:absolute; inset:max(var(--G) + var(--COL), 2 * var(--G) + var(--LF)) calc(var(--M) + 2 * var(--G) + var(--COL));    visibility:hidden; pointer-events:none; }   
 .zm img { position:absolute; left:0; top:0; max-width:none; cursor:grab; user-select:none; -webkit-user-drag:none; }
 .zm.arr, .zm.arr img { cursor:grabbing; }

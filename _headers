@@ -1,0 +1,20 @@
+/medias/*
+  Cache-Control: public, max-age=604800
+/flickr-export/*
+  Cache-Control: public, max-age=604800
+/flickr-mtb/*
+  Cache-Control: public, max-age=604800
+/airtable/*
+  Cache-Control: public, max-age=604800
+/recortes/*
+  Cache-Control: public, max-age=604800
+/sources/*
+  Cache-Control: public, max-age=604800
+/galeria/*
+  Cache-Control: public, max-age=604800
+/lq/*
+  Cache-Control: public, max-age=604800
+/compartir/*
+  Cache-Control: public, max-age=604800
+/fonts/*
+  Cache-Control: public, max-age=604800

@@ -24,3 +24,6 @@ html.cur0, html.cur0 * { cursor:default !important; }
 .row a { color:inherit; text-decoration:none; border-bottom:1px solid currentColor; }
 a[href*=".html"]:not([href^="http"]):not([href^="imagenes-vista"]):not([href^="cv-vista"]):not([href^="statement"]):not([href^="index"]),
 a[href^="/"]:not([href="/"], [href^="/#"], [href="/about"], [href="/statement"]) { cursor:zoom-in; }
+img.lq { background-size:cover; background-position:center; image-rendering:pixelated; }
+.lqc { background-size:contain; background-repeat:no-repeat; background-position:center; image-rendering:pixelated; }   
+.lqc > .lpie { visibility:hidden; }   
