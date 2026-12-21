@@ -1,0 +1,26 @@
+
+:root { --W:100vw; }   
+html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }   
+html { scrollbar-gutter:stable; }   
+* { box-sizing:border-box; }
+:root { --bg:#f6f6f6; --fg:#111; --gris:#bbbbbb; }
+:root { --F:clamp(20px, min(15.6px + 1.124vw, 8.9px + 2.222vh), 30px); --T:max(14px, var(--F) * 2 / 3); --P:max(clamp(10px, 8.1px + .488vw, 12px), var(--F) * 7 / 15); }
+:root { --LF:calc(var(--F) * 1.35); --LT:calc(var(--T) * 1.45); --LP:calc(var(--P) * 1.45); }
+:root { --G:min(50px, 5vw, max(16px, 5vh, 12.5vh - 37.5px)); --MAX:1700px; --M:max(0px, (var(--W) - var(--MAX)) / 2); --COL:calc((min(var(--W), var(--MAX)) - 13 * var(--G)) / 12); --CX:calc(var(--COL) + var(--G)); }
+@media (max-height:499px) { :root { --F:max(16px, 4vh); --T:max(13px, var(--F) * 2 / 3); --P:max(10px, var(--F) * 7 / 15); } }
+:where(a[href^="http"]:not(.vlb):not(.gal a):not([href*="armengol-altayo.com"])), :where(a[href^="http"]:not(.vlb):not(.gal a):not([href*="armengol-altayo.com"])):visited { color:#0000ff !important; }
+.nav { position:relative; display:inline-block; text-decoration:none; }
+.nav span { text-decoration:underline; text-decoration-thickness:.1em; text-underline-offset:.15em; }
+.nav i { position:absolute; top:0; font-style:normal; white-space:pre; } .nav .f-iz { right:100%; } .nav .f-de { left:100%; } .nav .f-en { position:relative; }
+.close { position:absolute; top:var(--G); right:calc(var(--M) + var(--G)); font-size:var(--F); line-height:var(--LF); }
+@media (min-height:500px) { .close { position:fixed; z-index:6; } }
+:is(.nav i, .baja, .lb button, .fi button)::after { content:''; position:absolute; inset:-1.5em -1em; }
+html.cur0, html.cur0 * { cursor:default !important; }   
+.row { display:flex; gap:1ch; font-size:var(--P); line-height:var(--LP); }
+.row .fx { flex:none; white-space:pre; } .fc > span { display:inline-block; width:calc(var(--FC, 15) * 1ch); }
+:is(.row, .expo) > .fc { display:none; }
+@media (max-width:599px) { :is(.row, .expo) > .fx { display:none; } :is(.row, .expo) > .fc { display:block; } }
+.row .fx, .row .ll { color:var(--gris); }
+.row a { color:inherit; text-decoration:none; border-bottom:1px solid currentColor; }
+a[href*=".html"]:not([href^="http"]):not([href^="imagenes-vista"]):not([href^="cv-vista"]):not([href^="statement"]):not([href^="index"]),
+a[href^="/"]:not([href="/"], [href^="/#"], [href="/about"], [href="/statement"]) { cursor:zoom-in; }

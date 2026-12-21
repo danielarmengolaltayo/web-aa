@@ -1,9 +1,36 @@
----
-permalink: 404.html
-layout: note
-title: "404"
-id: "not-found"
----
-
-<h1>Oops, that's a 404. 🙈</h1>
-<p>Looks like this page doesn't exist. <a href="/">Return home</a> to get a fresh start.</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daniel Armengol Altayó — 404</title>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/comun.css">
+<script src="/comun.js"></script>
+<style>
+  :root { --ST:clamp(90px, 63.7px + 6.742vw, 150px); }
+  :root { --TX:calc((var(--MAX) - 13 * var(--G)) / 2 + 5 * var(--G)); }
+  body { margin:0; background:#f6f6f6; color:#111; font:var(--T)/1.45 'Roboto', Helvetica, Arial, sans-serif; }
+  main { min-height:100vh; min-height:100dvh; display:flex; align-items:center; justify-content:center; padding:var(--G); }
+  .tx { width:100%; max-width:var(--TX); text-align:center; font-size:var(--F); line-height:1.35; }   
+  p { margin:0 0 1.35em; } p:last-child { margin:0; }   
+  .cita { color:#bbbbbb; }
+  a, a:visited { color:inherit; text-decoration:none; }
+  main { position:relative; z-index:1; }
+  #mini { position:fixed; z-index:0; pointer-events:none; }
+  .nav i::after { content:none; } .nav::after { content:''; position:absolute; inset:-1.35em -1em -1.35em -2.2em; }
+</style>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/compartir/icono.png" type="image/png">
+<link rel="apple-touch-icon" href="/compartir/apple-touch-icon.png">
+</head>
+<body>
+<main><div class="tx"><p>This particular page does not exist, or no longer does. But don’t worry, there is still plenty to explore.</p><p><a href="/" class="nav"><i class="f-iz" aria-hidden="true">← </i><span>Daniel</span></a></p></div></main>
+<script>document.addEventListener("keydown",e=>{if(!e.repeat&&(e.key==="Escape"||e.key==="ArrowLeft")){e.preventDefault();document.body.style.visibility="hidden";location.href="/"}});
+</script>
+<div id="mini" hidden></div>
+<script>if(matchMedia("(hover: hover)").matches)fetch("/medias/r100-sprite.json").then(r=>r.json()).then(S=>{const ALTO=50,mini=document.getElementById("mini");const L=Object.keys(S.m).filter(u=>!/-w?1000\.jpg$/.test(u)).sort(()=>Math.random()-.5);let C,F,act=-1;const rejilla=()=>{const n=L.length,r=innerWidth/innerHeight;C=Math.max(1,Math.round(Math.sqrt(n*r)));F=Math.ceil(n/C);act=-1;mini.hidden=true};const pon=(x,y)=>{const c=Math.min(C-1,Math.floor(x/innerWidth*C)),f=Math.min(F-1,Math.floor(y/innerHeight*F)),k=f*C+c;if(k===act)return;act=k;const u=L[k%L.length],s=S.m[u],z=ALTO/s[4],w=s[3]*z,[hw,hh]=S.tam[s[0]];const cx=(c+.5)*innerWidth/C,cy=(f+.5)*innerHeight/F;Object.assign(mini.style,{left:Math.max(0,Math.min(innerWidth-w,cx-w/2))+"px",top:Math.max(0,Math.min(innerHeight-ALTO,cy-ALTO/2))+"px",width:w+"px",height:ALTO+"px",backgroundImage:`url("/${S.hojas[s[0]]}")`,backgroundSize:`${hw*z}px ${hh*z}px`,backgroundPosition:`${-s[1]*z}px ${-s[2]*z}px`});mini.hidden=false};rejilla();addEventListener("resize",rejilla);addEventListener("mousemove",e=>e.target.closest(".nav")?(mini.hidden=true,act=-1):pon(e.clientX,e.clientY));document.documentElement.addEventListener("mouseleave",()=>{mini.hidden=true;act=-1});new Image().src="/"+S.hojas[0]});
+</script>
+<script>if (/^(www\.)?armengol-altayo\.com$/.test(location.hostname)) { const c = document.createElement('script'); c.async = true; c.src = 'https://gc.zgo.at/count.js'; c.dataset.goatcounter = 'https://danielarmengolaltayo.goatcounter.com/count'; document.head.append(c); }</script>
+</body>
+</html>

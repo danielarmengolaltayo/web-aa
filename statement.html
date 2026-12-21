@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daniel Armengol Altayó — Statement</title>
+<base href="/">
+<script>window.WEB = {"pag": "/statement", "fichas": ["something-is-wrong", "pay-per-follow", "shannons", "taster", "fade", "blanc", "ruleta", "p-ng", "us", "sabadell", "simon", "human-interface", "gif-me", "mov-me", "fly-me", "peloteo", "invaders", "guten-touch"]};</script>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="comun.css">
+<script src="comun.js"></script>
+<style>
+  :root { --ST:clamp(90px, 63.7px + 6.742vw, 150px); }
+  :root { --TX:calc((var(--MAX) - 13 * var(--G)) / 2 + 5 * var(--G)); }
+  body { margin:0; background:#f6f6f6; color:#111; font:var(--T)/1.45 'Roboto', Helvetica, Arial, sans-serif; }
+  main { min-height:100vh; min-height:100dvh; display:flex; align-items:center; justify-content:center; padding:var(--ST) var(--G); }
+  .tx { width:100%; max-width:var(--TX); text-align:left; }
+  p { margin:0 0 var(--LT); } p:last-child { margin:0; }
+  .cita { color:#bbbbbb; }
+  .back { position:fixed; left:0; right:0; bottom:var(--G); text-align:center; font-size:var(--F); line-height:1.35; }   
+  a, a:visited { color:inherit; text-decoration:none; }
+</style>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/compartir/icono.png" type="image/png">
+<link rel="apple-touch-icon" href="/compartir/apple-touch-icon.png">
+<meta name="description" content="Interaction seen from art, design and thought.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Daniel Armengol Altayó">
+<meta property="og:description" content="Interaction seen from art, design and thought.">
+<meta property="og:image" content="https://armengol-altayo.com/compartir/og-portada.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<main><div class="tx">
+  <p class="cita">“I don’t believe in art, I believe in artists.” — Marcel Duchamp</p>
+  <p class="cita">“Art does not transform anything, it does not change the world, it does not change reality. What the artist truly transforms, while evolving, transforming and completing his languages, is himself. And it is this man, transformed by art, who can, from life, transform reality.” — Jorge Oteiza</p>
+  <p>Our existence depends on our ability to interact with the environment and transform reality.</p>
+  <p>We are constantly transforming reality with our actions, directly or indirectly influencing everything surrounding us, while our environment, part of that same shared reality, influences each and every one of our behaviors.</p>
+  <p>My practice investigates and intervenes in this constant flow of influences, in an effort to make sense of my private reality.</p>
+  <p>The result is nothing more than the capture of an internal process. An excuse to share a part of myself. An opportunity to connect with others and take part in much bigger conversations. An opportunity to contribute to the stories that promote patterns of behavior based on commitment, responsibility, and respect for everything that exists.</p>
+</div></main>
+<div class="back"><a href="/#16" class="nav"><i class="f-iz" aria-hidden="true">↑ </i><span>Close</span></a></div>
+<script>const M=document.querySelector("main"),TX=M.querySelector(".tx");const margen=()=>{M.style.paddingTop="";const st=parseFloat(getComputedStyle(M).paddingBottom),g=parseFloat(getComputedStyle(document.querySelector(".back")).bottom);M.style.paddingTop=Math.max(g,Math.min(st,innerHeight-st-TX.offsetHeight))+"px"};new ResizeObserver(margen).observe(TX);addEventListener("resize",margen);
+</script>
+<script>document.addEventListener("keydown",e=>{if(!e.repeat&&(e.key==="Escape"||e.key==="ArrowUp")){e.preventDefault();document.body.style.visibility="hidden";location.href="/#16"}});
+</script>
+<script>if (/^(www\.)?armengol-altayo\.com$/.test(location.hostname)) { const c = document.createElement('script'); c.async = true; c.src = 'https://gc.zgo.at/count.js'; c.dataset.goatcounter = 'https://danielarmengolaltayo.goatcounter.com/count'; document.head.append(c); }</script>
+</body>
+</html>

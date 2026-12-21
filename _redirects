@@ -1,24 +1,22 @@
-# Redirects from what the browser requests to what we serve
-/                       /202103150041
-/pointless              /202104111309
-/follow                 /202103150141
-/artificialselfie       /202104131142
-/iamastrangeloop        /202103150108
-/strangeloop            /iamastrangeloop
-/sleepdisorder          https://vimeo.com/192059755
-/blanc                  https://vimeo.com/145127503
-/humaninterface         https://vimeo.com/4697849
-/payperfollow           https://github.com/danielarmengolaltayo/myself/blob/master/pay-per-follow.md
-/about                  /202103120016
-/statement              /202104071659
-/gifme                  https://luk3.org/projects/gifme.html
-/fade                   https://vimeo.com/144379085
-/goodbyefreethenipple   https://www.instagram.com/p/5asw09xY_p/
-/justthenipple          https://www.instagram.com/justthenipple/
-/gutentouch             https://vimeo.com/3288753
-/porfolio               https://airtable.com/appXubvScH7ZL2WJH/shr1AG6eRsUk5jgi4 
-/p-ng                   https://www.espadaysantacruz.com/projects/p-ng
-/simon                  https://www.flickr.com/photos/danielarmengolaltayo/albums/72157696451678665/
-/somethingiswrong       https://vimeo.com/234877889
-# Temporary redirects
-/sixminutes             https://danielarmengolaltayo.github.io/yesorno/
+# antiguas
+/iamastrangeloop  /i-am-a-strange-loop  301
+/sleepdisorder  /sleep-disorder  301
+# fichas: la dirección se queda; las pinta About
+/something-is-wrong  /about.html  200
+/pay-per-follow  /about.html  200
+/shannons  /about.html  200
+/taster  /about.html  200
+/fade  /about.html  200
+/blanc  /about.html  200
+/ruleta  /about.html  200
+/p-ng  /about.html  200
+/us  /about.html  200
+/sabadell  /about.html  200
+/simon  /about.html  200
+/human-interface  /about.html  200
+/gif-me  /about.html  200
+/mov-me  /about.html  200
+/fly-me  /about.html  200
+/peloteo  /about.html  200
+/invaders  /about.html  200
+/guten-touch  /about.html  200
