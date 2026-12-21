@@ -1,4 +1,4 @@
-# web estática: sin nada que construir
+# web estática: sin nada que construir. La orden no puede ir vacía: Netlify usaría la del panel (la de Jekyll; 2026-12-21)
 [build]
-  command = ""
+  command = "echo Web estática: nada que construir"
   publish = "."
