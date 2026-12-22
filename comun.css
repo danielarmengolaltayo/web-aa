@@ -4,10 +4,11 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
 html { scrollbar-gutter:stable; }   
 * { box-sizing:border-box; }
 :root { --bg:#f6f6f6; --fg:#111; --gris:#bbbbbb; }
-:root { --F:clamp(20px, (var(--W) - 2 * var(--G)) * .06, 30px); --T:max(14px, var(--F) * 2 / 3); --P:max(clamp(10px, 8.1px + .488vw, 12px), var(--F) * 7 / 15); }
+:root { --F:min(30px, max(20px, var(--W) * .05), max(16px, 3.75svh)); --T:max(min(14px, var(--F) * 13 / 16), var(--F) * 2 / 3); --P:max(min(clamp(10px, 8.1px + .488vw, 12px), var(--F) * 10 / 16), var(--F) * 7 / 15); }
 :root { --LF:calc(var(--F) * 1.35); --LT:calc(var(--T) * 1.45); --LP:calc(var(--P) * 1.45); }
 :root { --UNA:775px; }
-:root { --G:min(50px, var(--W) / 12); --GC:min(50px, var(--W) * .05); --MAX:1700px; --M:max(0px, (var(--W) - var(--MAX)) / 2); --COL:calc((min(var(--W), var(--MAX)) - 2 * var(--G) - 11 * var(--GC)) / 12); --CX:calc(var(--COL) + var(--GC)); }   
+:root { --G:min(50px, var(--W) / 12, 6.25svh); --GC:min(50px, var(--W) * .05); --MAX:1700px; --M:max(0px, (var(--W) - var(--MAX)) / 2); --COL:calc((min(var(--W), var(--MAX)) - 2 * var(--G) - 11 * var(--GC)) / 12); --CX:calc(var(--COL) + var(--GC)); }   
+html { min-width:360px; }
 :where(a[href^="http"]:not(.vlb):not(.gal a):not([href*="armengol-altayo.com"])), :where(a[href^="http"]:not(.vlb):not(.gal a):not([href*="armengol-altayo.com"])):visited { color:#0000ff !important; }
 .nav { position:relative; display:inline-block; text-decoration:none; }
 .nav span { text-decoration:underline; text-decoration-thickness:.1em; text-underline-offset:.15em; }
