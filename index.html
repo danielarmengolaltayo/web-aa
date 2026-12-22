@@ -28,10 +28,10 @@
   #tw .st:first-child::before { top:0; }
   #tw .in { position:relative; height:var(--vis); padding:var(--G) 0; display:flex; flex-direction:column; gap:var(--G); }
   html.vfin #tw { visibility:hidden; }
-  #tw .im { position:relative; flex:1 1 0; min-height:0; margin:0 calc(var(--M) + 2 * var(--G) + var(--COL)); }
+  #tw .im { position:relative; flex:1 1 0; min-height:0; margin:0 calc(var(--M) + var(--G) + var(--CX)); }
   #tw .im img { position:absolute; inset:0; margin:auto; max-width:100%; max-height:100%; object-fit:contain; }
   #tw .sub, #tw .n { font-size:var(--F); line-height:1.35; color:#ffe100; }
-  #tw .sub { margin:0 calc(var(--M) + 3 * var(--G) + 2 * var(--COL)); text-align:center; white-space:pre-line; }
+  #tw .sub { margin:0 calc(var(--M) + var(--G) + 2 * var(--CX)); text-align:center; white-space:pre-line; }
   #tw .sub span:empty { display:none; }
   #tw .n { position:absolute; right:calc(var(--M) + var(--G)); bottom:var(--G); }   
   #tw .sub div { max-width:1000px; margin:0 auto; }
@@ -70,11 +70,11 @@
     #tw .st:first-child .sub { margin-bottom:0; }
     #tw .cen .sub { margin-top:calc(2 * var(--LF)); }
   }
-  #g { position:relative; z-index:1; pointer-events:none; display:flex; flex-wrap:wrap; justify-content:center; gap:var(--G); }   
+  #g { position:relative; z-index:1; pointer-events:none; display:flex; flex-wrap:wrap; justify-content:center; gap:var(--GC); }   
   #g figure { margin:0; width:var(--q, 200px); min-height:calc(var(--q, 200px) + var(--cap, 37px)); display:flex; flex-direction:column; justify-content:center; }   
   #g a, #g .q { display:flex; justify-content:center; pointer-events:none; }
   #g img { display:block; max-width:var(--q, 200px); max-height:var(--q, 200px); width:auto; height:auto; pointer-events:auto; }   
-  #g.nw figcaption { white-space:nowrap; margin-left:calc(-1 * var(--G) / 2); margin-right:calc(-1 * var(--G) / 2); }   
+  #g.nw figcaption { white-space:nowrap; margin-left:calc(-1 * var(--GC) / 2); margin-right:calc(-1 * var(--GC) / 2); }   
   #g figcaption { pointer-events:auto; font-size:var(--P); line-height:var(--LP); margin-top:8px; text-align:center; }   
 </style>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
