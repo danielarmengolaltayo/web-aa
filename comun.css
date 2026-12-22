@@ -6,7 +6,7 @@ html { scrollbar-gutter:stable; }
 :root { --bg:#f6f6f6; --fg:#111; --gris:#bbbbbb; }
 :root { --F:min(30px, max(20px, var(--W) * .05), max(16px, 3.75svh)); --T:max(min(14px, var(--F) * 13 / 16), var(--F) * 2 / 3); --P:max(min(clamp(10px, 8.1px + .488vw, 12px), var(--F) * 10 / 16), var(--F) * 7 / 15); }
 :root { --LF:calc(var(--F) * 1.35); --LT:calc(var(--T) * 1.45); --LP:calc(var(--P) * 1.45); }
-:root { --UNA:775px; }
+:root { --UNA:calc(var(--F) * 775 / 30); }   
 :root { --OPA:calc(var(--F) * .22); --OPB:calc(var(--F) * .25); }
 :root { --G:min(50px, var(--W) / 12, 6.25svh); --GC:min(50px, var(--W) * .05); --MAX:1700px; --M:max(0px, (var(--W) - var(--MAX)) / 2); --COL:calc((min(var(--W), var(--MAX)) - 2 * var(--G) - 11 * var(--GC)) / 12); --CX:calc(var(--COL) + var(--GC)); }   
 html { min-width:360px; }
