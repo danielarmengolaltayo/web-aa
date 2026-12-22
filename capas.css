@@ -63,6 +63,7 @@
 .fi:not(:has(.fgr)) { padding-top:calc(var(--G) + 3 * var(--LF)); }
 .fi:not(:has(.fgr)) .fra { left:0; width:auto; height:calc(var(--G) + 3 * var(--LF)); }
 .fi:not(:has(.fgr)) .ftx { padding-top:0 !important; margin-left:calc(var(--M) + var(--G)); text-box:trim-both cap alphabetic; }
+@media (max-width:1164px) { .fi:not(:has(.fgr)) .ftx { margin-left:var(--FL); } }   
 .fi:not(:has(.fgr)) .fn { text-box:trim-both cap alphabetic; }
 .fi .ftx > p:first-child:not([class]) { position:fixed; z-index:15; top:var(--G); left:calc(var(--MED) + var(--M) + var(--G)); margin:0; }
 .fi .ftx > p:first-child:not([class])::before { content:'Daniel Armengol Altayó'; display:block; }
