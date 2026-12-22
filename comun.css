@@ -32,3 +32,4 @@ a[href^="/"]:not([href="/"], [href^="/#"], [href="/about"], [href="/statement"])
 img.lq { background-size:cover; background-position:center; image-rendering:pixelated; }
 .lqc { background-size:contain; background-repeat:no-repeat; background-position:center; image-rendering:pixelated; }   
 .lqc > .lpie { visibility:hidden; }   
+:focus-visible { outline:1px solid currentColor; outline-offset:.2em; }
