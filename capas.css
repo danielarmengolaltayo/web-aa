@@ -8,10 +8,10 @@
 .lb .im img, .lb .im video, .lb .im iframe, .fi .fim img, .fi .fim video, .fi .fim iframe { cursor:default; }   
 .lb .im img.z, .fi .fim img.z { cursor:zoom-in; }
 :root { --TOPE:calc(var(--G) + var(--LF)); --TXT:var(--G); --MED:calc(var(--SB, 0px) / 2); }   
-.ccl { position:fixed; top:var(--G); left:calc(var(--MED) + var(--M) + var(--G)); z-index:15; font-size:var(--F); line-height:var(--LF); }
+.ccl { position:fixed; top:var(--G); right:calc(var(--M) + var(--G) - var(--MED)); z-index:15; font-size:var(--F); line-height:var(--LF); }
 .ccl, .ccl:visited { color:var(--fg); } .ccl[hidden] { display:none; }
-.fra { position:fixed; top:0; left:0; width:calc(var(--MED) + var(--M) + var(--G) + 3.7 * var(--F)); height:calc(var(--TOPE) + var(--LF)); background:var(--bg); z-index:1; } .lb.foto .fra { display:none; }   
-@media (max-width:999px) { :root { --TXT:calc(var(--TOPE) + var(--LF)); } .fra { width:auto; right:0; } }
+.fra { position:fixed; top:0; right:0; width:calc(var(--M) + var(--G) + 3.7 * var(--F)); height:calc(var(--TOPE) + var(--LF)); background:var(--bg); z-index:1; } .lb.foto .fra { display:none; }   
+@media (max-width:999px) { :root { --TXT:calc(var(--TOPE) + var(--LF)); } .fra { width:auto; left:0; } }
 .lb button, .fi button { position:absolute; top:50%; transform:translateY(-50%); background:none; border:0; padding:0; font:var(--F)/var(--LF) 'Roboto', Helvetica, Arial, sans-serif; color:var(--fg); cursor:pointer; }
 .lpie { position:absolute; left:0; right:0; margin-inline:auto; width:fit-content; max-width:var(--FW); text-align:center; font-size:var(--P); line-height:var(--LP); color:var(--fg); cursor:auto; }
 .lb .im { position:absolute; top:calc(var(--TOPE) + var(--G)); bottom:calc(var(--TOPE) + var(--G)); left:calc(var(--MED) + var(--M) + var(--G) + var(--CX)); width:calc(10 * var(--COL) + 9 * var(--G)); display:flex; align-items:center; justify-content:center; container-type:size; }
