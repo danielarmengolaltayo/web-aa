@@ -8,7 +8,7 @@
 .lb .im img, .lb .im video, .lb .im iframe, .fi .fim img, .fi .fim video, .fi .fim iframe { cursor:default; }   
 .lb .im img.z, .fi .fim img.z { cursor:zoom-in; }
 :root { --TOPE:calc(var(--G) + var(--LF)); --TXT:var(--G); }   
-.ccl { position:fixed; top:var(--G); right:calc(var(--M) + var(--G)); z-index:15; font-size:var(--F); line-height:var(--LF); }
+.ccl { position:fixed; top:calc(var(--G) - var(--OPA)); right:calc(var(--M) + var(--G)); z-index:15; font-size:var(--F); line-height:var(--LF); }
 .ccl, .ccl:visited { color:var(--fg); } .ccl[hidden] { display:none; }
 @media (max-height:499px) {
   .ccl { position:absolute; right:calc(100% - var(--W) + var(--M) + var(--G)); }
@@ -23,7 +23,7 @@
 .lb .im { position:absolute; top:calc(var(--TOPE) + var(--G)); bottom:calc(var(--TOPE) + var(--G)); left:calc(var(--M) + var(--G) + var(--CX)); width:calc(10 * var(--COL) + 9 * var(--GC)); display:flex; align-items:center; justify-content:center; container-type:size; }
 .lb .im img, .lb .im video { max-width:100%; max-height:100%; object-fit:contain; }
 .lb .im iframe { width:min(100cqw, 100cqh * 16 / 9); aspect-ratio:16 / 9; border:0; }   
-.lb .cap { position:absolute; left:0; width:var(--W); bottom:var(--G); text-align:right; padding-right:calc(var(--M) + var(--G)); font-size:var(--F); line-height:var(--LF); }
+.lb .cap { transform:translateY(var(--OPB)); position:absolute; left:0; width:var(--W); bottom:var(--G); text-align:right; padding-right:calc(var(--M) + var(--G)); font-size:var(--F); line-height:var(--LF); }
 .lb .pv { left:calc(var(--M) + var(--G)); } .lb .nx { left:calc(var(--W) - var(--M) - var(--G)); transform:translate(-100%, -50%); }
 .lb.una .im { left:calc(var(--M) + var(--G)); width:calc(12 * var(--COL) + 11 * var(--GC)); }
 .fi.una .fim { margin-left:calc(var(--M) + var(--G)); width:calc(12 * var(--COL) + 11 * var(--GC)); }
@@ -39,7 +39,7 @@
 .fi .fim iframe { position:absolute; inset:0; margin:auto; width:min(100cqw, 100cqh * 16 / 9); height:min(100cqh, 100cqw * 9 / 16); border:0; display:block; }   
 .fi .fim img, .fi .fim video { position:absolute; inset:0; margin:auto; max-width:100%; max-height:100%; width:auto; height:auto; display:block; }
 .fi .fpv { left:calc(-1 * var(--CX)); } .fi .fnx { right:calc(-1 * var(--CX)); }
-.fi .fn { position:relative; top:var(--G); height:0; flex-shrink:0; width:var(--W); text-align:right; padding-right:calc(var(--M) + var(--G)); }   
+.fi .fn { transform:translateY(var(--OPB)); position:relative; top:var(--G); height:0; flex-shrink:0; width:var(--W); text-align:right; padding-right:calc(var(--M) + var(--G)); }   
 .fi.con-n { padding-bottom:calc(var(--TOPE) + var(--G)); }   
 .fi.con-n .fn { margin-top:auto; }   
 @media (min-width:1165px) {
@@ -56,7 +56,7 @@
 :is(.fi, .lb) .ftx .fgr { text-align:center; }   
 :is(.fi, .lb) .ftx .fgr.rojo { color:#ff0000; }   
 .fi:has(.fgr) { padding-top:var(--TOPE); padding-bottom:var(--G) !important; }
-.fi:has(.fgr) .fn { position:fixed; z-index:2; top:var(--G); left:0; right:auto; height:auto; margin:0; padding:0; text-align:center; }
+.fi:has(.fgr) .fn { transform:none; position:fixed; z-index:2; top:calc(var(--G) - var(--OPA)); left:0; right:auto; height:auto; margin:0; padding:0; text-align:center; }
 .fi:has(.fgr) .ftx { order:1; padding-top:var(--G) !important; }
 .fi .ftx .fgr { margin:0; }
 .fi .ftx .fgr + p { margin-top:var(--LT); }
@@ -68,8 +68,10 @@
 :is(.fi:not(:has(.fgr)), .lb) .ftx > :last-child:is(:first-child, p:first-child:not([class]) + *) { text-box:trim-both cap alphabetic; }
 .fi .ftx > p:first-child:not([class]) { text-box:normal !important; }   
 @media (max-width:1164px) { :is(.fi:not(:has(.fgr)), .lb) .ftx { margin-left:var(--FL); } }   
-.fi:not(:has(.fgr)) .fn { text-box:trim-both cap alphabetic; }
-:is(.fi .ftx > p:first-child:not([class]), .lca) { position:fixed; z-index:15; top:var(--G); left:calc(var(--M) + var(--G)); margin:0; }
+.fi:not(:has(.fgr)) .fn { text-box:trim-both cap alphabetic; transform:none; }
+.fi.con-n:not(:has(.fgr)) { padding-bottom:calc(var(--TOPE) + var(--G) - .54 * var(--F)); }
+.lb:not(.foto) .im { bottom:calc(var(--TOPE) + var(--G) - .555 * var(--F)); }
+:is(.fi .ftx > p:first-child:not([class]), .lca) { position:fixed; z-index:15; top:calc(var(--G) - var(--OPA)); left:calc(var(--M) + var(--G)); margin:0; }
 .lca { font-size:var(--F); line-height:var(--LF); cursor:auto; } .lca[hidden] { display:none; }   
 @media (max-width:919px) and (min-height:500px) { .fi:has(.fgr) .lca { display:none; } }   
 .fi .ftx > p:first-child:not([class])::before { content:'Daniel Armengol Altayó'; display:block; }

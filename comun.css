@@ -7,6 +7,7 @@ html { scrollbar-gutter:stable; }
 :root { --F:min(30px, max(20px, var(--W) * .05), max(16px, 3.75svh)); --T:max(min(14px, var(--F) * 13 / 16), var(--F) * 2 / 3); --P:max(min(clamp(10px, 8.1px + .488vw, 12px), var(--F) * 10 / 16), var(--F) * 7 / 15); }
 :root { --LF:calc(var(--F) * 1.35); --LT:calc(var(--T) * 1.45); --LP:calc(var(--P) * 1.45); }
 :root { --UNA:775px; }
+:root { --OPA:calc(var(--F) * .22); --OPB:calc(var(--F) * .25); }
 :root { --G:min(50px, var(--W) / 12, 6.25svh); --GC:min(50px, var(--W) * .05); --MAX:1700px; --M:max(0px, (var(--W) - var(--MAX)) / 2); --COL:calc((min(var(--W), var(--MAX)) - 2 * var(--G) - 11 * var(--GC)) / 12); --CX:calc(var(--COL) + var(--GC)); }   
 html { min-width:360px; }
 :where(a[href^="http"]:not(.vlb):not(.gal a):not([href*="armengol-altayo.com"])), :where(a[href^="http"]:not(.vlb):not(.gal a):not([href*="armengol-altayo.com"])):visited { color:#0000ff !important; }
@@ -17,7 +18,7 @@ html { min-width:360px; }
   font-size:var(--P); line-height:1; font-weight:normal; vertical-align:calc(.3555 * (var(--F) - var(--P))); }
 .tc.fl b { width:var(--KH); padding:0; justify-content:center; }
 .nav .tc:first-child { padding-right:.3em; } .nav .tc:last-child { padding-left:.3em; }   
-.close { position:absolute; top:var(--G); right:calc(var(--M) + var(--G)); font-size:var(--F); line-height:var(--LF); }
+.close { position:absolute; top:calc(var(--G) - var(--OPA)); right:calc(var(--M) + var(--G)); font-size:var(--F); line-height:var(--LF); }
 @media (min-height:500px) { .close { position:fixed; z-index:6; } }
 :is(.nav i, .baja, .lb button, .fi button)::after { content:''; position:absolute; inset:-1.5em -1em; }
 html.cur0, html.cur0 * { cursor:default !important; }   
