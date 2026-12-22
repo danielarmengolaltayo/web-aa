@@ -1,6 +1,7 @@
 
 :root { --W:100vw; }   
 html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }   
+html.capa { scrollbar-gutter:auto !important; } html.capa body { margin-right:var(--SB, 0px); }   
 html { scrollbar-gutter:stable; }   
 * { box-sizing:border-box; }
 :root { --bg:#f6f6f6; --fg:#111; --gris:#bbbbbb; }

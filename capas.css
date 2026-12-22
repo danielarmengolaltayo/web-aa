@@ -2,13 +2,13 @@
 :root { --FL:calc(var(--M) + var(--G) + 3 * var(--CX)); --FW:calc(6 * var(--COL) + 5 * var(--GC)); }
 @media (max-width:1164px) { :root { --FW:min(12 * var(--COL) + 11 * var(--GC), var(--UNA)); --FL:calc(var(--M) + var(--G) + (12 * var(--COL) + 11 * var(--GC) - var(--FW)) / 2); } }
 [data-lb], a.cap, [data-ficha], a.fic, span.gal a, a.vlb, .vth, [data-f] img { cursor:zoom-in; }
-.lb, .fi { touch-action:pan-y pinch-zoom; position:fixed; inset:0; right:calc(-1 * var(--SB, 0px)); z-index:10; background:var(--bg); color:var(--fg); cursor:zoom-out; }
+.lb, .fi { touch-action:pan-y pinch-zoom; position:fixed; inset:0; z-index:10; background:var(--bg); color:var(--fg); cursor:zoom-out; }
 .lb[hidden], .fi[hidden], .lb [hidden], .fi [hidden] { display:none; }
 .lb video:focus, .fi video:focus, .fi:focus { outline:none; }   
 .lb .im img, .lb .im video, .lb .im iframe, .fi .fim img, .fi .fim video, .fi .fim iframe { cursor:default; }   
 .lb .im img.z, .fi .fim img.z { cursor:zoom-in; }
 :root { --TOPE:calc(var(--G) + var(--LF)); --TXT:var(--G); }   
-.ccl { position:fixed; top:calc(var(--G) - var(--OPA)); right:calc(var(--M) + var(--G)); z-index:15; font-size:var(--F); line-height:var(--LF); }
+.ccl { position:fixed; top:calc(var(--G) - var(--OPA)); right:calc(var(--M) + var(--G) + var(--SB, 0px)); z-index:15; font-size:var(--F); line-height:var(--LF); }
 .ccl, .ccl:visited { color:var(--fg); } .ccl[hidden] { display:none; }
 @media (max-height:499px) {
   .ccl { position:absolute; right:calc(100% - var(--W) + var(--M) + var(--G)); }
@@ -80,7 +80,7 @@
 :is(.fi, .lb) .ftx .fmo { white-space:pre; display:table; margin-inline:auto; text-align:left; }   
 :is(.fi, .lb) .ftx ul { margin:0; padding-left:1.1em; }   
 .lpie a, .lpie a:visited, :is(.fi, .lb) .ftx .fpq a { color:inherit; text-decoration:none; border-bottom:1px solid currentColor; }
-.zm { position:fixed; inset:0; right:calc(-1 * var(--SB, 0px)); z-index:11; background:none; overflow:hidden; cursor:zoom-out; touch-action:pinch-zoom; }   
+.zm { position:fixed; inset:0; z-index:11; background:none; overflow:hidden; cursor:zoom-out; touch-action:pinch-zoom; }   
 .zm[hidden] { display:none; }
 html.zma .lb > *, html.zma .fi > * { visibility:hidden; }
 html.zma .fi { overflow:hidden; }
