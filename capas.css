@@ -49,9 +49,11 @@
 :is(.fi, .lb) .ftx .ll { color:var(--gris); }
 :is(.fi, .lb) .ftx .fgr { text-align:center; }   
 :is(.fi, .lb) .ftx .fgr.rojo { color:#ff0000; }   
-.fi .ftx .fgr { z-index:2; position:fixed; top:var(--G); left:0; right:calc(-1 * var(--SB, 0px)); margin:0; }   
-.fi .ftx .fgr + p { margin-top:0; }
-.fi:has(.fgr) { padding-top:max(2 * var(--G) + var(--COL), var(--TOPE) + var(--LF)); }   
+.fi:has(.fgr) { padding-top:var(--TOPE); padding-bottom:var(--G) !important; }
+.fi:has(.fgr) .fn { position:fixed; z-index:2; top:var(--G); left:0; right:calc(-1 * var(--SB, 0px)); height:auto; margin:0; padding:0; text-align:center; }
+.fi:has(.fgr) .ftx { order:1; padding-top:var(--G) !important; }
+.fi .ftx .fgr { margin:0; }
+.fi .ftx .fgr + p { margin-top:var(--LT); }
 .fi:not(:has(.fgr)) { padding-top:calc(var(--G) + 3 * var(--LF)); }
 .fi:not(:has(.fgr)) .fra { left:0; width:auto; height:calc(var(--G) + 3 * var(--LF)); }
 .fi:not(:has(.fgr)) .ftx { padding-top:0 !important; margin-left:calc(var(--M) + var(--G)); text-box:trim-both cap alphabetic; }
