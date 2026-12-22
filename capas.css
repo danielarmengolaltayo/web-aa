@@ -13,7 +13,7 @@
 @media (max-height:499px) {
   .ccl { position:absolute; right:calc(100% - var(--W) + var(--M) + var(--G)); }
   .fra { display:none; }
-  .fi .ftx > p:first-child:not([class]) { position:absolute !important; left:calc(var(--M) + var(--G)) !important; }
+  :is(.fi .ftx > p:first-child:not([class]), .lca) { position:absolute !important; left:calc(var(--M) + var(--G)) !important; }
   .fi:has(.fgr) .fn { position:absolute !important; }
 }
 .fra { position:fixed; top:0; right:0; width:calc(var(--M) + var(--G) + 4.6 * var(--F)); height:calc(var(--TOPE) + var(--LF)); background:var(--bg); z-index:1; } .lb.foto .fra { display:none; }   
@@ -69,7 +69,9 @@
 .fi .ftx > p:first-child:not([class]) { text-box:normal !important; }   
 @media (max-width:1164px) { :is(.fi:not(:has(.fgr)), .lb) .ftx { margin-left:var(--FL); } }   
 .fi:not(:has(.fgr)) .fn { text-box:trim-both cap alphabetic; }
-.fi .ftx > p:first-child:not([class]) { position:fixed; z-index:15; top:var(--G); left:calc(var(--M) + var(--G)); margin:0; }
+:is(.fi .ftx > p:first-child:not([class]), .lca) { position:fixed; z-index:15; top:var(--G); left:calc(var(--M) + var(--G)); margin:0; }
+.lca { font-size:var(--F); line-height:var(--LF); cursor:auto; } .lca[hidden] { display:none; }   
+@media (max-width:919px) and (min-height:500px) { .fi:has(.fgr) .lca { display:none; } }   
 .fi .ftx > p:first-child:not([class])::before { content:'Daniel Armengol Altayó'; display:block; }
 .fi .ftx > p:first-child:not([class]) + p { margin-top:0; }
 :is(.fi, .lb) .ftx:has(.fgr) { text-align:center; }
