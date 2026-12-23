@@ -3,6 +3,8 @@
 @media (max-width:1164px) { :root { --FW:min(12 * var(--COL) + 11 * var(--GC), var(--UNA)); --FL:calc(var(--M) + var(--G) + (12 * var(--COL) + 11 * var(--GC) - var(--FW)) / 2); } }
 [data-lb], a.cap, [data-ficha], a.fic, span.gal a, a.vlb, .vth, [data-f] img { cursor:zoom-in; }
 .lb, .fi { touch-action:pan-y pinch-zoom; position:fixed; inset:0; z-index:10; background:var(--bg); color:var(--fg); cursor:zoom-out; }
+html.flu { overflow:hidden auto; scroll-snap-type:none; } html.flu body { height:0; overflow:clip; }
+:is(.lb, .fi).flu { position:absolute; inset:0 0 auto; min-height:100vh; min-height:100dvh; overflow:visible; }
 .lb[hidden], .fi[hidden], .lb [hidden], .fi [hidden] { display:none; }
 .lb video:focus, .fi video:focus, .fi:focus { outline:none; }   
 .lb .im img, .lb .im video, .lb .im iframe, .fi .fim img, .fi .fim video, .fi .fim iframe { cursor:default; }   
