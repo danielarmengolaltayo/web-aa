@@ -19,8 +19,8 @@ html { min-width:360px; }
   font-size:var(--P); line-height:1; font-weight:normal; vertical-align:calc(.3555 * (var(--F) - var(--P))); }
 .tc.fl b { width:var(--KH); padding:0; justify-content:center; }
 .nav .tc:first-child { padding-right:.3em; } .nav .tc:last-child { padding-left:.3em; }   
-.close { position:absolute; top:calc(var(--G) - var(--OPA)); right:calc(var(--M) + var(--G)); font-size:var(--F); line-height:var(--LF); }
-@media (min-height:500px) { .close { position:fixed; z-index:6; } }
+.close { position:absolute; z-index:6;  top:calc(var(--G) - var(--OPA)); right:calc(var(--M) + var(--G)); font-size:var(--F); line-height:var(--LF); }
+@media (min-height:500px) { .close { position:fixed; } }
 :is(.nav i, .baja, .lb button, .fi button)::after { content:''; position:absolute; inset:-1.5em -1em; }
 html.cur0, html.cur0 * { cursor:default !important; }   
 .row { display:flex; gap:1ch; font-size:var(--P); line-height:var(--LP); }
