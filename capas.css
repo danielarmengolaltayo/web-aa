@@ -16,7 +16,7 @@
   :is(.fi .ftx > p:first-child:not([class]), .lca) { position:absolute !important; left:calc(var(--M) + var(--G)) !important; }
   .fi:has(.fgr) .fn { position:absolute !important; }
 }
-.fra { position:fixed; top:0; right:0; width:calc(var(--M) + var(--G) + 4.6 * var(--F)); height:calc(var(--TOPE) + var(--LF)); background:var(--bg); z-index:1; } .lb.foto .fra { display:none; }   
+.fra { position:fixed; top:0; right:var(--SB, 0px);  width:calc(var(--M) + var(--G) + 4.6 * var(--F)); height:calc(var(--TOPE) + var(--LF)); background:var(--bg); z-index:1; } .lb.foto .fra { display:none; }   
 @media (max-width:1164px) { :root { --TXT:calc(var(--TOPE) + var(--LF)); } .fra { width:auto; left:0; } }
 .lb button, .fi button { position:absolute; top:50%; transform:translateY(-50%); background:none; border:0; padding:0; font:var(--F)/var(--LF) 'Roboto', Helvetica, Arial, sans-serif; color:var(--fg); cursor:pointer; }
 .lpie { position:absolute; left:0; right:0; margin-inline:auto; width:fit-content; max-width:var(--FW); text-align:center; font-size:var(--P); line-height:var(--LP); color:var(--fg); cursor:auto; }
