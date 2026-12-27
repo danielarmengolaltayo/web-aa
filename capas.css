@@ -7,6 +7,7 @@ html.flu { overflow:hidden auto; scroll-snap-type:none; } html.flu body { height
 :is(.lb, .fi).flu { position:absolute; inset:0 0 auto; min-height:100vh; min-height:100dvh; overflow:visible; }
 .lb[hidden], .fi[hidden], .lb [hidden], .fi [hidden] { display:none; }
 .lb video:focus, .fi video:focus, .fi:focus { outline:none; }   
+.fi:not(:has(.fgr)), .lb:has(> .lca:not([hidden]), > .ftx:not([hidden])) { cursor:default; }   
 .lb .im img, .lb .im video, .lb .im iframe, .fi .fim img, .fi .fim video, .fi .fim iframe { cursor:default; }   
 .lb .im img.z, .fi .fim img.z { cursor:zoom-in; }
 :root { --TOPE:calc(var(--G) + var(--LF)); --TXT:var(--G); }   
@@ -30,7 +31,7 @@ html.flu { overflow:hidden auto; scroll-snap-type:none; } html.flu body { height
 .lb.una .im { left:calc(var(--M) + var(--G)); width:calc(12 * var(--COL) + 11 * var(--GC)); }
 .fi.una .fim { margin-left:calc(var(--M) + var(--G)); width:calc(12 * var(--COL) + 11 * var(--GC)); }
 .lb .ftx { position:absolute; top:calc(var(--G) + 3 * var(--LF)); left:0; }
-.lb .lgal:not([hidden]) { display:grid; gap:var(--LP) calc(var(--GC) / 2); justify-content:center; align-content:center; font-size:var(--P); line-height:var(--LP); cursor:zoom-out; }
+.lb .lgal:not([hidden]) { display:grid; gap:var(--LP) calc(var(--GC) / 2); justify-content:center; align-content:center; font-size:var(--P); line-height:var(--LP); cursor:inherit; }
 .lb .lgal a { display:flex; flex-direction:column; align-items:center; gap:4px; color:var(--fg); text-decoration:none; cursor:zoom-in; }
 .lb .lgal img { width:100%; height:auto; display:block; cursor:zoom-in; }
 .lb .lgal img.vend { opacity:.2; }   
@@ -80,6 +81,13 @@ html.flu { overflow:hidden auto; scroll-snap-type:none; } html.flu body { height
 .fi .ftx > p:first-child:not([class]) + p { margin-top:0; }
 :is(.fi, .lb) .ftx:has(.fgr) { text-align:center; }
 :is(.fi, .lb) .ftx .fmo { white-space:pre; display:table; margin-inline:auto; text-align:left; }   
+.fi:not(:has(.fgr)) .ftx > .fmo { display:block; width:max-content; margin-top:var(--G); text-box:trim-both cap alphabetic; }
+.fi:not(:has(.fgr)) .ftx > .fds:has(+ .fmo) { text-box:trim-both cap alphabetic; }
+@media (min-width:1165px) {
+  .fi:not(:has(.fgr)) .ftx:has(> .fmo) { width:calc(12 * var(--COL) + 11 * var(--GC)); pointer-events:none; }
+  .fi:not(:has(.fgr)) .ftx:has(> .fmo) > * { pointer-events:auto; }
+  .fi:not(:has(.fgr)) .ftx > .fds:has(+ .fmo) { max-width:var(--FW); }
+}
 :is(.fi, .lb) .ftx ul { margin:0; padding-left:1.1em; }   
 .lpie a, .lpie a:visited, :is(.fi, .lb) .ftx .fpq a { color:inherit; text-decoration:none; border-bottom:1px solid currentColor; }
 .zm { position:fixed; inset:0; z-index:11; background:none; overflow:hidden; cursor:zoom-out; touch-action:pinch-zoom; }   
